@@ -1,7 +1,9 @@
 import { Clock, MapPin, MessageCircle, Navigation, Phone } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import { OpenStatusPill } from "@/components/OpenStatusPill";
 import { PureVegMark } from "@/components/PureVegMark";
+import { VisitMapCard } from "@/components/VisitMapCard";
 import { BUSINESS } from "@/data/business";
 import { getOpeningStatus } from "@/lib/hours";
 
@@ -101,16 +103,39 @@ export default function VisitPage() {
           </div>
         </div>
 
-        <div className="lg:col-span-7">
-          <div className="overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-white shadow-sm">
-            <iframe
-              title="Map showing Maha Shiv Shakti Special Bhajipav at GH-5 Chopati, Sector 16, Gandhinagar"
-              src={BUSINESS.coordinates.embedUrl}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-[420px] w-full border-0 lg:h-[620px]"
-            />
+        <div className="space-y-6 lg:col-span-7">
+          <div className="relative overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-[#F2EAE0] shadow-sm">
+            <div className="relative aspect-[16/10] w-full bg-[#181210]">
+              <Image
+                src="/images/shop/storefront-angle.jpg"
+                alt="Maha Shiv Shakti Special Bhajipav storefront at Stall No-78, GH-5 Chopati"
+                fill
+                sizes="(max-width: 1024px) 100vw, 58vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border-subtle)] bg-white px-6 py-4">
+              <div>
+                <p className="font-display text-lg font-bold text-[#1F1815]">
+                  Stall No-78 · GH-5 Chopati, Sector 16
+                </p>
+                <p className="text-xs text-[#574B45]">
+                  GH Road, Sector 16, Gandhinagar 382016
+                </p>
+              </div>
+              <a
+                href={BUSINESS.coordinates.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-press inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-[#1F1815]/20 bg-[#FAF6F0] px-4 py-2 text-xs font-semibold text-[#1F1815] hover:bg-[#F2EAE0]"
+              >
+                <Navigation className="h-3.5 w-3.5 text-[#A61B1B]" aria-hidden="true" />
+                Directions
+              </a>
+            </div>
           </div>
+
+          <VisitMapCard />
         </div>
       </div>
     </div>

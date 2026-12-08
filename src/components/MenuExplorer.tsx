@@ -98,7 +98,7 @@ export function MenuExplorer() {
             ))}
           </div>
 
-          <div className="relative w-full md:w-72">
+          <div className="relative w-full md:w-80">
             <Search
               className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#574B45]"
               aria-hidden="true"
@@ -107,7 +107,7 @@ export function MenuExplorer() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search dosa, bhajipav, paneer..."
+              placeholder="Search dosa, bhajipav, paneer"
               aria-label="Search menu items"
               className="min-h-[44px] w-full rounded-full border border-[var(--border-subtle)] bg-white pl-10 pr-10 text-base text-[#1F1815] placeholder:text-[#574B45]/70 focus:border-[#A61B1B] focus:outline-none sm:text-sm"
             />

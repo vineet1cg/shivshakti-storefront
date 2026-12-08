@@ -176,8 +176,8 @@ export default function HomePage() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-[#F2EAE0]">
               <Image
-                src="/images/shop/storefront-seating.jpg"
-                alt="Open-air Chopati seating at Maha Shiv Shakti Special Bhajipav"
+                src="/images/dishes/veg-manchurian-rice.jpg"
+                alt="Freshly wok-tossed Veg. Manchurian Rice served at Maha Shiv Shakti Special Bhajipav"
                 fill
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="object-cover"

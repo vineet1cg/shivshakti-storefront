@@ -54,13 +54,23 @@ export function GalleryGrid() {
             onClick={() => setLightboxIndex(idx)}
             className="card-lift group flex flex-col overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-white text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A61B1B]"
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F2EAE0]">
+            <div
+              className={`relative aspect-[4/3] w-full overflow-hidden ${
+                item.category === "rate-card" || item.width / item.height > 1.5
+                  ? "bg-[#181210]"
+                  : "bg-[#F2EAE0]"
+              }`}
+            >
               <Image
                 src={item.src}
                 alt={item.title}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+                className={
+                  item.category === "rate-card" || item.width / item.height > 1.5
+                    ? "object-contain transition-transform duration-300 ease-out group-hover:scale-[1.02]"
+                    : "object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+                }
               />
             </div>
             <div className="space-y-1 p-4">
