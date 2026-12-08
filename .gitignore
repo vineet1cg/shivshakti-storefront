@@ -11,3 +11,4 @@ whatsapp-media/
 # Local env & agent hook scratch
 .env*.local
 .impeccable/config.local.json
+*.tsbuildinfo
