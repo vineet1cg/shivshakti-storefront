@@ -13,10 +13,10 @@ export const BUSINESS = {
   proprietor: "R. M. Prajapati",
   tagline: "Pure Veg Chopati Dining — Bhajipav, Dosas, Chinese, Dalbati & Pizza",
   description:
-    "Pure vegetarian family restaurant at GH-5 Chopati, Sector 16, Gandhinagar. Known for authentic Bhajipav, Veg Pulav, South Indian Dosas, Indo-Chinese starters & noodles, Hot & Sour and Manchow Soups, Special Tadka Dalbati, and Italian Pizza freshly prepared with Amul Butter, Amul Paneer, and Ankur Groundnut Oil.",
+    "Pure vegetarian family restaurant at GH-5 Chopati, Sector 16, Gandhinagar. Known for authentic Bhajipav, Veg Pulav, South Indian Dosas, Indo-Chinese starters & noodles, Hot & Sour and Manchow Soups, Special Tadka Dalbati, and Italian Pizza freshly prepared with Amul Butter and Amul Paneer.",
   establishedYear: 1996,
   dietaryLabel: "100% Pure Vegetarian",
-  ingredients: ["Amul Butter", "Amul Paneer", "Ankur Groundnut Oil"],
+  ingredients: ["Amul Butter", "Amul Paneer"],
   prepTimeNote: "Every order is prepared fresh — please allow a minimum of 20 minutes.",
   seatingNote: "Open-air Chopati seating and takeaway available daily.",
   address: {

@@ -72,7 +72,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "dish-bhajipav-oil",
     title: "Bhajipav (Oil)",
-    caption: "Classic bhajipav prepared in Ankur Groundnut Oil with fresh coriander",
+    caption: "Classic bhajipav topped with fresh coriander and served with toasted pav",
     category: "bhajipau-pulav",
     src: "/images/dishes/bhajipav-oil.jpg",
     width: 1200,

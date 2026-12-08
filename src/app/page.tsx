@@ -109,9 +109,14 @@ export default function HomePage() {
       {/* Signature Dishes Showcase */}
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
-          <h2 className="font-display text-3xl font-bold tracking-tight text-[#1F1815]">
-            Fresh From the Tawa &amp; Wok
-          </h2>
+          <div className="space-y-1">
+            <h2 className="font-display text-3xl font-bold tracking-tight text-[#1F1815]">
+              Fresh From the Tawa &amp; Wok
+            </h2>
+            <p className="text-sm text-[#574B45]">
+              Prices shown are for takeaway and dine-in.
+            </p>
+          </div>
           <Link
             href="/gallery"
             className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-[#A61B1B] hover:underline"
