@@ -21,7 +21,7 @@ export function GalleryGrid() {
           Dishes, Chopati Seating &amp; Rate Card
         </h1>
         <p className="max-w-2xl text-sm text-[#574B45]">
-          Real photos from Shop No-78 at GH-5 Chopati, Sector 16 — tap any photo to inspect full size.
+          Real photos from Shop No-77 at GH-5 Chopati, Sector 16 — tap any photo to inspect full size.
         </p>
       </div>
 

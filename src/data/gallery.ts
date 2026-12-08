@@ -53,8 +53,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "shop-angle",
-    title: "Stall No-78 Entrance View",
-    caption: "Front view showing Stall No-78 banner and dining setup",
+    title: "Shop No-77 Entrance View",
+    caption: "Front view showing Shop No-77 storefront banner and dining setup",
     category: "storefront",
     src: "/images/shop/storefront-angle.jpg",
     width: 4032,

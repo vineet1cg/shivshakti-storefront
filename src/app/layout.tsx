@@ -20,7 +20,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3100"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://shivshakti-storefront.vercel.app"),
   title: {
     default: `${BUSINESS.name} | GH-5 Chopati, Gandhinagar`,
     template: `%s | ${BUSINESS.shortName}`,

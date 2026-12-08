@@ -108,7 +108,7 @@ export default function VisitPage() {
             <div className="relative aspect-[16/10] w-full bg-[#181210]">
               <Image
                 src="/images/shop/storefront-angle.jpg"
-                alt="Maha Shiv Shakti Special Bhajipav storefront at Stall No-78, GH-5 Chopati"
+                alt="Maha Shiv Shakti Special Bhajipav storefront at Shop No-77, GH-5 Chopati"
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 className="object-cover"
@@ -117,7 +117,7 @@ export default function VisitPage() {
             <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border-subtle)] bg-white px-6 py-4">
               <div>
                 <p className="font-display text-lg font-bold text-[#1F1815]">
-                  Stall No-78 · GH-5 Chopati, Sector 16
+                  Shop No-77 · GH-5 Chopati, Sector 16
                 </p>
                 <p className="text-xs text-[#574B45]">
                   GH Road, Sector 16, Gandhinagar 382016

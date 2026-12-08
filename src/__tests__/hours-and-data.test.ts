@@ -37,8 +37,8 @@ describe("getOpeningStatus (Asia/Kolkata 15:30-23:00)", () => {
 });
 
 describe("business, reviews, and gallery data integrity", () => {
-  it("uses Shop No-78 and both verified phones", () => {
-    expect(BUSINESS.address.shopNumber).toBe("Shop No-78");
+  it("uses Shop No-77 and both verified phones", () => {
+    expect(BUSINESS.address.shopNumber).toBe("Shop No-77");
     expect(BUSINESS.phones).toHaveLength(2);
     expect(BUSINESS.phones.map((p) => p.digits)).toEqual(["7041460078", "9723163540"]);
   });

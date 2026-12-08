@@ -20,13 +20,13 @@ export const BUSINESS = {
   prepTimeNote: "Every order is prepared fresh — please allow a minimum of 20 minutes.",
   seatingNote: "Open-air Chopati seating and takeaway available daily.",
   address: {
-    shopNumber: "Shop No-78",
+    shopNumber: "Shop No-77",
     area: "GH-5 Chopati, GH Road, Sector 16",
     city: "Gandhinagar",
     state: "Gujarat",
     postalCode: "382016",
     country: "India",
-    full: "Shop No-78, GH-5 Chopati, GH Road, Sector 16, Gandhinagar, Gujarat 382016",
+    full: "Shop No-77, GH-5 Chopati, GH Road, Sector 16, Gandhinagar, Gujarat 382016",
   },
   coordinates: {
     lat: 23.23226547241211,
