@@ -1,0 +1,13 @@
+# Dependencies & Build
+node_modules/
+.next/
+out/
+.turbo/
+
+# Raw WhatsApp exports (curated assets live in public/images/)
+*.zip
+whatsapp-media/
+
+# Local env & agent hook scratch
+.env*.local
+.impeccable/config.local.json
