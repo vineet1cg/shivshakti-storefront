@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf6f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2eae0;
+  --ink-primary: #1f1815;
+  --ink-secondary: #574b45;
+  --brand-crimson: #a61b1b;
+  --brand-crimson-hover: #8c1515;
+  --brand-gold: #b4650e;
+  --veg-green: #15803d;
+  --border-subtle: rgba(31, 24, 21, 0.1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    text-rendering: optimizeLegibility;
+    caret-color: #a61b1b;
+    text-underline-offset: 0.2em;
+  }
+
+  ::selection {
+    background-color: #a61b1b;
+    color: #faf6f0;
+  }
+
+  :focus-visible {
+    outline: 2px solid #a61b1b;
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native top-layer modal scroll containment (no body overflow locking) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(20, 14, 11, 0.72);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Tactile button press and scoped hover */
+.btn-press {
+  transition: transform 160ms var(--ease-out), background-color 160ms var(--ease-out),
+    border-color 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+
+.btn-press:active {
+  transform: scale(0.98);
+}
+
+.card-lift {
+  transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out),
+    border-color 200ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
