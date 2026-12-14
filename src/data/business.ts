@@ -29,10 +29,10 @@ export const BUSINESS = {
     full: "Shop No-78, GH-5 Chopati, GH Road, Sector 16, Gandhinagar, Gujarat 382016",
   },
   coordinates: {
-    lat: 23.23226547241211,
-    lng: 72.64968872070312,
-    mapsUrl: "https://www.google.com/maps/search/?api=1&query=23.23226547241211,72.64968872070312",
-    embedUrl: "https://maps.google.com/maps?q=23.23226547241211,72.64968872070312&z=17&output=embed",
+    lat: 23.232235,
+    lng: 72.6496723,
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=23.2322350,72.6496723",
+    embedUrl: "https://maps.google.com/maps?q=23.2322350,72.6496723&z=17&output=embed",
   },
   hours: {
     summary: "Monday – Sunday, 3:30 PM – 11:00 PM",
