@@ -57,4 +57,16 @@ export const BUSINESS = {
       whatsappHref: "https://wa.me/919723163540",
     },
   ] satisfies PhoneContact[],
+  socials: {
+    instagram: {
+      label: "Instagram",
+      handle: "@mahashivshaktigh5",
+      url: "https://www.instagram.com/mahashivshaktigh5/",
+    },
+    youtube: {
+      label: "YouTube",
+      handle: "@mahashivshaktigh5",
+      url: "https://www.youtube.com/@mahashivshaktigh5",
+    },
+  },
 } as const;
