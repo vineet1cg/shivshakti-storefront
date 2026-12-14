@@ -1,4 +1,4 @@
-import { Clock, Instagram, MapPin, MessageCircle, Navigation, Phone, UtensilsCrossed, Youtube } from "lucide-react";
+import { Clock, Facebook, Instagram, MapPin, MessageCircle, Navigation, Phone, UtensilsCrossed, Youtube } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -153,6 +153,21 @@ export default function PromoPage() {
             <div>
               <p className="text-sm font-bold text-[#1F1815]">YouTube Shorts &amp; Kitchen</p>
               <p className="text-xs text-[#574B45]">{BUSINESS.socials.youtube.handle}</p>
+            </div>
+          </a>
+
+          <a
+            href={BUSINESS.socials.facebook.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-press flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-white p-4 hover:border-[#A61B1B]/40 sm:col-span-2"
+          >
+            <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FAF6F0] text-[#A61B1B]">
+              <Facebook className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div>
+              <p className="text-sm font-bold text-[#1F1815]">Facebook Page</p>
+              <p className="text-xs text-[#574B45]">{BUSINESS.socials.facebook.handle}</p>
             </div>
           </a>
         </div>

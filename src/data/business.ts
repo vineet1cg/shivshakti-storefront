@@ -68,5 +68,10 @@ export const BUSINESS = {
       handle: "@mahashivshaktigh5",
       url: "https://www.youtube.com/@mahashivshaktigh5",
     },
+    facebook: {
+      label: "Facebook",
+      handle: "Maha Shiv Shakti Bhajipav GH-5",
+      url: "https://www.facebook.com/profile.php?id=61597472435858",
+    },
   },
 } as const;
