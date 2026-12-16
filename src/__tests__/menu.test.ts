@@ -12,7 +12,7 @@ describe("menu dataset integrity", () => {
 
   it("has valid image paths for every photographed dish", () => {
     const withImages = ALL_MENU_ITEMS.filter((item) => Boolean(item.image));
-    expect(withImages).toHaveLength(32);
+    expect(withImages).toHaveLength(31);
     for (const item of withImages) {
       const fullPath = path.join(process.cwd(), "public", item.image!);
       expect(existsSync(fullPath), `Missing dish image ${item.image}`).toBe(true);

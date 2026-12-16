@@ -43,8 +43,8 @@ describe("business, reviews, and gallery data integrity", () => {
     expect(BUSINESS.phones.map((p) => p.digits)).toEqual(["7041460078", "9723163540"]);
   });
 
-  it("has 43 unique curated gallery items with valid files on disk", () => {
-    expect(GALLERY_ITEMS).toHaveLength(43);
+  it("has 42 unique curated gallery items with valid files on disk", () => {
+    expect(GALLERY_ITEMS).toHaveLength(42);
     expect(RATE_CARD_PAGES).toHaveLength(4);
     for (const item of GALLERY_ITEMS) {
       const fullPath = path.join(process.cwd(), "public", item.src);

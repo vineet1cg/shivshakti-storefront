@@ -313,15 +313,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     height: 4032,
   },
   {
-    id: "dish-cheese-butter-pulav",
-    title: "Sp. Cheese Butter Pulav",
-    caption: "Tawa pulav enriched with Amul Butter and topped with shredded cheese",
-    category: "bhajipau-pulav",
-    src: "/images/dishes/cheese-butter-pulav.jpg",
-    width: 3024,
-    height: 4032,
-  },
-  {
     id: "dish-paneer-butter-pulav",
     title: "Sp. Paneer Butter Pulav",
     caption: "Tawa vegetable pulav cooked with Amul Paneer and Amul Butter",
@@ -372,8 +363,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption: "Traditional Rajasthani-style baked bati served with hot dal",
     category: "dalbati-rice-pizza",
     src: "/images/dishes/dalbati-4-pcs.jpg",
-    width: 3023,
-    height: 4031,
+    width: 2802,
+    height: 2898,
   },
   {
     id: "dish-fry-papad",
@@ -381,8 +372,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     caption: "Crisp golden fried papad served fresh",
     category: "dalbati-rice-pizza",
     src: "/images/dishes/fry-papad.jpg",
-    width: 2802,
-    height: 2898,
+    width: 2993,
+    height: 2415,
   },
   {
     id: "rate-1",
